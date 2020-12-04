@@ -21,9 +21,13 @@
 
 * [SharpUtils](https://github.com/IllidanS4/SharpUtils)
 
+# Other
+
+* [MiscUtil](https://github.com/loory/MiscUtil)
+
 # CLR
 
-* [coreclr](https://github.com/dotnet/coreclr)
+* [runtime](https://github.com/dotnet/runtime)
 
 # Debugging
 

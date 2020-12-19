@@ -38,6 +38,7 @@
 * [symreader](https://github.com/dotnet/symreader)
 * [symreader-portable](https://github.com/dotnet/symreader-portable)
 * [microsoft-pdb](https://github.com/Microsoft/microsoft-pdb)
+* [portable-pdb](https://github.com/dotnet/core/blob/master/Documentation/diagnostics/portable_pdb.md)
 * [PDB-Downloader](https://github.com/rajkumar-rangaraj/PDB-Downloader)
 
 # IL
